@@ -1,0 +1,6 @@
+{
+  "name": "Eid Card 🌙",
+  "description": "Create and share beautifully nostalgic virtual Eid cards for Eid-ul-Azha with the spirit of sacrifice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
